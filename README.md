@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Sanchi Arora 👋
 
-<!--
-**sanchiarora2216/sanchiarora2216** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Engineering student · AI reliability and evaluation · Japan**
 
-Here are some ideas to get you started:
+I study Mechanical and Electrical Systems Engineering at Kyoto University of Advanced Science (KUAS) on a 100% KUAS-E scholarship. I'm interested in how we can tell when AI systems are wrong, and where to spend limited effort checking them.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔍 What I'm working on
+
+**[TraceTriage](https://sanchiarora2216.github.io/TraceTriage/)**: an exploratory, AI-assisted Python prototype that prioritizes which steps in a financial AI workflow to verify under a cost budget. The v0.2 pilot compares eight policies across 120 synthetic workflows. Testing with real AI agents is future work.
+👉 [Try the live demo](https://sanchiarora2216.github.io/TraceTriage/demo.html)
+
+**Reservoir computing**: professor-led research on the trade-off between fading memory and nonlinear processing, and whether a reservoir can adapt to balance the two.
+
+## 🌱 Currently learning
+
+AI agent evaluation · Benchmark design · API integration · Computer vision
+
+## 🛠️ Tools
+
+Python · Java · MATLAB · HTML/CSS/JavaScript · Git/GitHub · Linux · Arduino · Sensor integration · Electronics prototyping
+
+## 🤝 Beyond code
+
+I founded **CyberSahyog**, a media-literacy initiative promoting critical thinking about misinformation and responsible digital practices. I also spent 4 years as a JYEP animator, guiding juniors and high school students.
+
+**Languages:** English, Hindi, Japanese (elementary)
+
+## 📫 Get in touch
+
+I'm open to research, technology, software and engineering internship opportunities.
+
+[Portfolio](https://sanchiarora2216.github.io/Sanchi-Arora-portfolio/) · [LinkedIn](https://www.linkedin.com/in/sanchi-arora-22198226a/) · [Email](mailto:sanchiarora2216@gmail.com)
