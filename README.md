@@ -6,8 +6,7 @@ I study Mechanical and Electrical Systems Engineering at Kyoto University of Adv
 
 ## 🔍 What I'm working on
 
-**[TraceTriage](https://sanchiarora2216.github.io/TraceTriage/)**: an exploratory, AI-assisted Python prototype that prioritizes which steps in a financial AI workflow to verify under a cost budget. The v0.2 pilot compares eight policies across 120 synthetic workflows. Testing with real AI agents is future work.
-👉 [Try the live demo](https://sanchiarora2216.github.io/TraceTriage/demo.html)
+**[TraceTriage — research overview & interactive demo](https://sanchiarora2216.github.io/TraceTriage/demo.html)**: an exploratory, AI-assisted Python prototype that prioritizes which steps in a financial AI workflow to verify under a cost budget. The v0.2 pilot compares eight policies across 120 synthetic workflows. Testing with real AI agents is future work.
 
 **Reservoir computing**: professor-led research on the trade-off between fading memory and nonlinear processing, and whether a reservoir can adapt to balance the two.
 
